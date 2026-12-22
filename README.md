@@ -3,7 +3,7 @@
 ##  Bem-vindo ao meu perfil!
 
 - 📫 Entre em contato comigo! **axolotlbr.gg@gmail.com**
-- 🔮 Portfólio - **https://https://fabi.is-a.dev/**
+- 🔮 Portfólio - **https://fabi.is-a.dev/**
 - 💜 Axolotl BR - **https://axolotl-br.shardweb.app/**
 
 ### 🛠️ Experiência de trabalho
